@@ -3,7 +3,7 @@ using XRL;
 using XRL.World;
 
 namespace ModoMods.AutoexplorePlus {
-  [HasCallAfterGameLoaded]
+  [HasCallAfterGameLoaded] [PlayerMutator]
   public class Main : IPlayerMutator {
     public static void Register(GameObject? player) {
         player?.RequirePart<IgnoreUnawareHostiles>();
